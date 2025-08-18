@@ -59,8 +59,11 @@ export default {
             850: '#1a1a1a',
             900: '#0a0a0a'
           },
-          accent: '#ffffff',
-          'accent-dark': '#000000'
+          red: {
+            DEFAULT: '#dc2626',
+            dark: '#b91c1c',
+            light: '#ef4444'
+          }
         }
       },
       fontFamily: {

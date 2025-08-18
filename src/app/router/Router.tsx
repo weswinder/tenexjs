@@ -4,7 +4,13 @@ import {
   LandingPage,
   DashboardPage,
   SettingsPage,
-  PricingPage
+  PricingPage,
+  DocsPage,
+  ArchitecturePage,
+  AuthenticationPage,
+  ConvexPage,
+  DeploymentPage,
+  ConfigurationPage
 } from '@/pages';
 
 function RedirectToLanding() {
@@ -19,6 +25,12 @@ function AuthenticatedApp() {
         <Route path="/dashboard" element={<DashboardPage />} />
         <Route path="/settings/*" element={<SettingsPage />} />
         <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/docs" element={<DocsPage />} />
+        <Route path="/docs/architecture" element={<ArchitecturePage />} />
+        <Route path="/docs/authentication" element={<AuthenticationPage />} />
+        <Route path="/docs/convex" element={<ConvexPage />} />
+        <Route path="/docs/deployment" element={<DeploymentPage />} />
+        <Route path="/docs/configuration" element={<ConfigurationPage />} />
         <Route path="*" element={<Navigate to="/dashboard" replace />} />
       </Routes>
     </div>
@@ -31,6 +43,12 @@ function UnauthenticatedApp() {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/docs" element={<DocsPage />} />
+        <Route path="/docs/architecture" element={<ArchitecturePage />} />
+        <Route path="/docs/authentication" element={<AuthenticationPage />} />
+        <Route path="/docs/convex" element={<ConvexPage />} />
+        <Route path="/docs/deployment" element={<DeploymentPage />} />
+        <Route path="/docs/configuration" element={<ConfigurationPage />} />
         <Route path="*" element={<RedirectToLanding />} />
       </Routes>
     </div>

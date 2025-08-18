@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Header, Footer } from '@/shared/ui';
+import { ArrowLeft } from 'lucide-react';
 import { cn } from '../../../lib/utils';
 
 interface SettingsLayoutProps {
@@ -22,6 +23,15 @@ export function SettingsLayout({ children }: SettingsLayoutProps) {
       
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="mb-8">
+          <div className="flex items-center mb-4">
+            <Link 
+              to="/dashboard"
+              className="flex items-center text-te-gray-600 dark:text-te-gray-400 hover:text-te-red transition-colors font-mono mr-4"
+            >
+              <ArrowLeft className="w-4 h-4 mr-2" />
+              Back to Dashboard
+            </Link>
+          </div>
           <h1 className="text-3xl font-bold text-te-black dark:text-te-white font-mono">
             Settings
           </h1>
@@ -46,7 +56,7 @@ export function SettingsLayout({ children }: SettingsLayoutProps) {
                         className={cn(
                           'block px-3 py-2 rounded-md text-sm font-mono transition-colors',
                           isActive
-                            ? 'bg-te-black dark:te-white text-white'
+                            ? 'bg-te-red text-white'
                             : 'text-te-gray-600 dark:text-te-gray-400 hover:bg-te-gray-100 dark:hover:bg-te-gray-800 hover:text-te-black dark:hover:text-te-white'
                         )}
                       >

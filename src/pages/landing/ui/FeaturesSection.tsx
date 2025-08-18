@@ -3,22 +3,22 @@ import { Zap, Shield, Code, Rocket } from 'lucide-react';
 
 const features = [
   {
-    icon: <Zap className="w-8 h-8 text-te-black dark:text-te-white" />,
+    icon: <Zap className="w-8 h-8 text-te-red" />,
     title: "Lightning Fast",
     description: "Built with Vite and React 19 for optimal performance and developer experience."
   },
   {
-    icon: <Shield className="w-8 h-8 text-te-black dark:text-te-white" />,
+    icon: <Shield className="w-8 h-8 text-te-red" />,
     title: "Secure by Default",
     description: "Better Auth integration with enterprise-grade security and session management."
   },
   {
-    icon: <Code className="w-8 h-8 text-te-black dark:text-te-white" />,
+    icon: <Code className="w-8 h-8 text-te-red" />,
     title: "Developer First",
     description: "Feature Sliced Design architecture with TypeScript and modern tooling."
   },
   {
-    icon: <Rocket className="w-8 h-8 text-te-black dark:text-te-white" />,
+    icon: <Rocket className="w-8 h-8 text-te-red" />,
     title: "Ready to Scale",
     description: "Convex backend with real-time data sync and automatic scaling."
   }

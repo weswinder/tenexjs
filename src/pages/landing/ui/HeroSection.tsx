@@ -11,11 +11,11 @@ export function HeroSection() {
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl md:text-6xl font-bold text-te-black dark:text-te-white mb-6 font-mono">
             Build Better Products
-            <span className="block text-te-black dark:text-te-white font-bold">Faster</span>
+            <span className="block text-te-red font-bold">Faster</span>
           </h1>
           
           <p className="text-xl text-te-gray-600 dark:text-te-gray-400 max-w-3xl mx-auto mb-8 font-mono leading-relaxed">
-            The modern boilerplate for building SaaS applications with React, Convex, and Better Auth. 
+            The modern boilerplate for building SaaS applications with React, Convex, Better Auth, and Autumn. 
             Get started in minutes, not weeks.
           </p>
           
@@ -25,12 +25,13 @@ export function HeroSection() {
               className="font-mono px-8"
               onClick={() => setShowAuthModal(true)}
             >
-              Get Started Free
+              Get Started Now
             </Button>
             <Button 
               size="lg" 
               variant="outline" 
               className="font-mono px-8"
+              onClick={() => window.location.href = '/docs'}
             >
               View Documentation
             </Button>

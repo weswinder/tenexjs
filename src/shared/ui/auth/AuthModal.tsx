@@ -26,7 +26,7 @@ export function AuthModal({ isOpen, onClose, defaultMode = 'login' }: AuthModalP
             <button
               className={`flex-1 py-2 text-sm font-medium font-mono ${
                 mode === 'login'
-                  ? 'text-te-black dark:te-white border-b-2 border-te-black dark:te-white'
+                  ? 'text-te-red border-b-2 border-te-red'
                   : 'text-te-gray-600 dark:text-te-gray-400 hover:text-te-black dark:hover:text-te-white'
               }`}
               onClick={() => setMode('login')}
@@ -36,7 +36,7 @@ export function AuthModal({ isOpen, onClose, defaultMode = 'login' }: AuthModalP
             <button
               className={`flex-1 py-2 text-sm font-medium font-mono ${
                 mode === 'signup'
-                  ? 'text-te-black dark:te-white border-b-2 border-te-black dark:te-white'
+                  ? 'text-te-red border-b-2 border-te-red'
                   : 'text-te-gray-600 dark:text-te-gray-400 hover:text-te-black dark:hover:text-te-white'
               }`}
               onClick={() => setMode('signup')}
